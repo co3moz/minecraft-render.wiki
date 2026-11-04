@@ -1,6 +1,6 @@
 # Minecraft 26.2
 
-907 blocks / items rendered at 256×256.
+907 blocks / items rendered.
 
 <table>
 <tr>
