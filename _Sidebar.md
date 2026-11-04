@@ -16,6 +16,7 @@
 - [Minecraft 1.11.2](Blocks-1.11.2)
 - [Minecraft 1.10.2](Blocks-1.10.2)
 - [Minecraft 1.9.4](Blocks-1.9.4)
+- [Minecraft 1.8.9](Blocks-1.8.9)
 
 ### Mods
 
