@@ -2,6 +2,20 @@
 
 - [Minecraft 26.3](Blocks-26.3)
 - [Minecraft 26.2](Blocks-26.2)
+- [Minecraft 26.1.2](Blocks-26.1.2)
+- [Minecraft 1.21.11](Blocks-1.21.11)
+- [Minecraft 1.20.6](Blocks-1.20.6)
+- [Minecraft 1.19.4](Blocks-1.19.4)
+- [Minecraft 1.18.2](Blocks-1.18.2)
+- [Minecraft 1.17.1](Blocks-1.17.1)
+- [Minecraft 1.16.5](Blocks-1.16.5)
+- [Minecraft 1.15.2](Blocks-1.15.2)
+- [Minecraft 1.14.4](Blocks-1.14.4)
+- [Minecraft 1.13.2](Blocks-1.13.2)
+- [Minecraft 1.12.2](Blocks-1.12.2)
+- [Minecraft 1.11.2](Blocks-1.11.2)
+- [Minecraft 1.10.2](Blocks-1.10.2)
+- [Minecraft 1.9.4](Blocks-1.9.4)
 
 ### Mods
 
