@@ -1,5 +1,6 @@
 ### Versions
 
+- [Minecraft 26.4](Blocks-26.4)
 - [Minecraft 26.3](Blocks-26.3)
 - [Minecraft 26.2](Blocks-26.2)
 - [Minecraft 26.1.2](Blocks-26.1.2)
@@ -20,6 +21,7 @@
 
 ### Changes
 
+- [Minecraft 26.4 (from 26.3)](Changes-26.4)
 - [Minecraft 26.3 (from 26.2)](Changes-26.3)
 - [Minecraft 26.2 (from 26.1.2)](Changes-26.2)
 - [Minecraft 26.1.2 (from 1.21.11)](Changes-26.1.2)
